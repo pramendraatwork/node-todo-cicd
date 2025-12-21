@@ -4,8 +4,7 @@ env:
   variables:
     IMAGE_REPO_NAME: "node-to-do"
     IMAGE_TAG: "latest"
-  parameter-store:
-    AWS_DEFAULT_REGION: "/codebuild/aws-region"
+    AWS_DEFAULT_REGION: "us-east-1"
 
 phases:
   pre_build:
@@ -33,3 +32,4 @@ phases:
 artifacts:
   files:
     - imagedefinitions.json
+
